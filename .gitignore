@@ -1,0 +1,4 @@
+/bin/
+*.exe
+bookstore
+.DS_Store
